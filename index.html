@@ -280,9 +280,20 @@
       .hero-cta { justify-content: center; } .phone-peek { display: none; }
       .mix-grid { grid-template-columns: 1fr; max-width: 520px; }
     }
+
+    /* ===== Black Friday 2026 banner — shown/hidden by the dated script before </body> ===== */
+    .sale-banner { background: var(--navy); color: var(--cream); text-align: center; font-family: var(--mono); font-size: 1.2rem; letter-spacing: 1px; }
+    .sale-banner[hidden] { display: none; }
+    .sale-banner a { display: block; padding: 8px 16px; color: inherit; text-decoration: none; text-wrap: balance; }
+    .sale-banner a:hover span { color: var(--coral); }
+    .sale-banner strong { color: var(--gold); font-weight: normal; }
   </style>
 </head>
 <body>
+
+  <aside class="sale-banner" id="sale-banner" hidden>
+    <a data-goatcounter-click="appstore-sale-banner" href="https://apps.apple.com/app/id6467522749?pt=119038783&amp;ct=web-bf26&amp;mt=8" target="_blank" rel="noopener"><strong>BLACK FRIDAY:</strong> <span id="sale-banner-text">Unlimited Tapes $3.99 (reg. $5.99), Nov 27–30</span> →</a>
+  </aside>
 
   <!-- NAV -->
   <nav>
@@ -534,6 +545,21 @@
       window.addEventListener('scroll', onScroll, { passive: true });
       window.addEventListener('resize', onScroll);
       spy();
+    })();
+  </script>
+  <script>
+    // Black Friday 2026: heads-up before Nov 27, live sale Nov 27–30, gone from Dec 1.
+    // Uses the visitor's local date, matching how App Store pricing dates roll over per storefront.
+    // Safe to delete this script, the #sale-banner markup, and its CSS after the sale.
+    (function () {
+      const now = new Date();
+      const saleStart = new Date(2026, 10, 27);
+      const saleEnd = new Date(2026, 11, 1);
+      if (now >= saleEnd) return;
+      if (now >= saleStart) {
+        document.getElementById('sale-banner-text').textContent = 'Unlimited Tapes $3.99 (reg. $5.99) through Nov 30';
+      }
+      document.getElementById('sale-banner').hidden = false;
     })();
   </script>
 
