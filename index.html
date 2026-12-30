@@ -132,6 +132,22 @@
     .teaser a:hover .go { color: var(--gold); }
 
     /* ===== Press marquee ===== */
+    /* Road Test Monthly */
+    .shootout { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 42px;
+      padding: 22px 26px; border: 3px solid var(--navy); box-shadow: 5px 5px var(--navy);
+      background: var(--paper); color: var(--navy); text-decoration: none; text-align: left; }
+    .shootout .masthead { display: block; font: italic 900 1.4rem/1 Arial, sans-serif; text-transform: uppercase; letter-spacing: -.055em; }
+    .shootout .masthead b { color: #ad3524; }
+    .shootout .masthead::after { content: ""; display: block; margin: 6px 0 0; height: 10px; transform: skewX(-14deg);
+      background: linear-gradient(#ad3524 30%, transparent 30% 40%, #e97843 40% 65%, transparent 65% 75%, var(--gold) 75%); }
+    .shootout .pitch { font: 1.45rem/1.12 var(--hand); }
+    .shootout .go { background: var(--gold); padding: 10px 14px; border: 2px solid; font: bold .9rem/1.3 var(--mono); }
+    .shootout:hover .go, .shootout:focus-visible .go { background: var(--navy); color: var(--gold); border-color: var(--navy); }
+    @media (max-width: 950px) {
+      .shootout { flex-direction: column; text-align: center; padding: 22px 14px; gap: 16px; }
+      .shootout .masthead { font-size: min(6vw, 1.4rem); }
+    }
+
     .press { background: var(--navy); color: var(--cream); border-top: 4px solid var(--gold); border-bottom: 4px solid var(--gold); padding: 22px 24px; text-align: center; }
     .press .top { font-family: var(--hand); font-size: 1.7rem; color: #fff; }
     .press .top .star { color: var(--gold); }
@@ -353,9 +369,14 @@
     <div class="steps">
       <div class="step"><div class="num">01</div><h3>Tell us your trip</h3><p>Tell us where you're headed, what you're listening to, and the vibe you're after.</p></div>
       <div class="step"><div class="num">02</div><h3>Let it dig</h3><p>Trip Tunes searches far beyond your usual playlists to uncover music connected to the places you'll pass through.</p></div>
-      <div class="step"><div class="num">03</div><h3>Preview &amp; edit</h3><p>Tweak the tracklist, then save it locally or in Apple Music.</p></div>
+      <div class="step"><div class="num">03</div><h3>Preview &amp; edit</h3><p>Tweak the tracklist, then keep it in the app, save it to Apple Music, or send it to Spotify and more.</p></div>
       <div class="step"><div class="num">04</div><h3>Share it</h3><p>Send mixtapes to friends — no blank tape required.</p></div>
     </div>
+    <a class="shootout" href="/road-trip-playlist-app-comparison/" data-goatcounter-click="home-compare-apps">
+      <span class="masthead">Road Test <b>Monthly</b></span>
+      <span class="pitch">Five road trip playlist apps.<br>One deeply biased editor.</span>
+      <span class="go">Compare the apps &rarr;</span>
+    </a>
   </section>
 
   <!-- SEE IT IN ACTION -->
@@ -398,9 +419,9 @@
         </div>
       </div>
       <div>
-        <p class="tag">TRACK 04</p><h3>Save to Apple Music</h3>
-        <p>One tap and your mixtape is waiting in Apple Music, ready for the drive.</p>
-        <p class="fineprint">Apple Music is a trademark of Apple Inc. Trip Tunes isn't affiliated with Apple.</p>
+        <p class="tag">TRACK 04</p><h3>Save to Apple Music, Spotify &amp; more</h3>
+        <p>One tap and your mixtape is waiting in Apple Music, ready for the drive. More of a Spotify person? Export your tape there, or to other supported services, through Soundiiz.</p>
+        <p class="fineprint">Transfers are provided by Soundiiz. Your music service may require an account or subscription, and track availability can vary. Apple Music is a trademark of Apple Inc. Spotify is a trademark of Spotify AB. Trip Tunes isn't affiliated with Apple, Spotify, or Soundiiz.</p>
       </div>
     </div>
   </section>
@@ -505,7 +526,7 @@
       <h3>Score free gift tapes 🎁</h3>
       <p>Every new traveler gets a handful of blank tapes to create playlists. Need more? Pick up additional tapes anytime, and keep an eye out for surprise gift tapes along the way.</p>
     </div>
-    <p class="disclaimer">For the full experience you'll need an Apple Music subscription. Without one, you can preview tracks but can't play full songs or save playlists to your library. Trip Tunes isn't affiliated with Apple.</p>
+    <p class="disclaimer">You'll need an Apple Music subscription to play full songs in Trip Tunes or save playlists to your Apple Music library. Without one, you can still preview tracks and export your tapes to Spotify and other supported services through Soundiiz. Trip Tunes isn't affiliated with Apple, Spotify, or Soundiiz.</p>
   </section>
 
   <!-- FINAL CTA -->
@@ -517,8 +538,8 @@
 
   <footer>
     <!-- TODO: APP_STORE_URL + optional socials -->
-    <a href="https://apps.apple.com/app/id6467522749" target="_blank" rel="noopener" data-goatcounter-click="appstore">APP STORE</a> · <a href="press-kit/" data-goatcounter-click="press-kit">PRESS KIT</a> · <a href="tapes/">GIFT TAPES</a> · <a href="privacy/">PRIVACY</a><br/><br/>
-    © 2026 TRIP TUNES · NOT AFFILIATED WITH APPLE · APPLE MUSIC IS A TRADEMARK OF APPLE INC.
+    <a href="https://apps.apple.com/app/id6467522749" target="_blank" rel="noopener" data-goatcounter-click="appstore">APP STORE</a> · <a href="press-kit/" data-goatcounter-click="press-kit">PRESS KIT</a> · <a href="tapes/">GIFT TAPES</a> · <a href="road-trip-playlist-app-comparison/">COMPARE APPS</a> · <a href="privacy/">PRIVACY</a><br/><br/>
+    © 2026 TRIP TUNES · NOT AFFILIATED WITH APPLE, SPOTIFY, OR SOUNDIIZ · APPLE MUSIC IS A TRADEMARK OF APPLE INC. · SPOTIFY IS A TRADEMARK OF SPOTIFY AB.
   </footer>
 
   <!-- Scroll-spy: highlight the last section whose top has scrolled under the nav -->

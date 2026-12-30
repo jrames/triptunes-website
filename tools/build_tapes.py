@@ -24,6 +24,7 @@ INDEXABLE_PATHS = [
     "/b-sides/",
     "/b-sides/wall/",
     "/press-kit/",
+    "/road-trip-playlist-app-comparison/",
     "/privacy/",
     "/suggest-a-trip/",
     "/tapes/",

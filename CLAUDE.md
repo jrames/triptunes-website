@@ -66,10 +66,11 @@ body in system serif/sans.
 - The big source mockup `assets/video/Detail Mockup *.MP4` is **gitignored**
   (kept local, transcoded to `triptunes-demo-framed.mp4`). Same for `*.mov`,
   `raw-*`, `Simulator Screenshot*`, `_archive/`, and secrets.
-- **Privacy policy is the iOS-app policy, verbatim.** Canonical copy is a GitHub
-  gist; `/privacy/` is a styled duplicate — keep them in sync, and keep it
-  app-focused (no website/analytics language, to avoid confusing App Store
-  review).
+- **Privacy policy is the iOS-app policy.** `/privacy/` is the canonical copy:
+  App Store Connect and the app's shop both link to
+  `https://triptunes.xyz/privacy/`. (An older GitHub gist copy is retired; don't
+  update it.) Keep it app-focused (no website/analytics language, to avoid
+  confusing App Store review).
 - **Analytics: GoatCounter** (privacy-friendly, cookie-free, no consent banner).
   Script is on each page; click events use `data-goatcounter-click` (`appstore`,
   `press-kit`). It is intentionally **not** on `/privacy/`.
@@ -118,3 +119,7 @@ section. Keep those entry points intact as new tapes are generated.
   bite, so reason about Safari explicitly.
 - Match each file's existing inline style; don't introduce a build tool, a
   framework, or external CSS/JS without a reason.
+
+## Current website release prep
+
+- `docs/3.0-website-copy-review.md` — October 25 copy changes, current-release versus v3-preview boundary, and publication follow-ups.
