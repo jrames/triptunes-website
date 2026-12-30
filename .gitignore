@@ -26,3 +26,8 @@ assets/screenshots/Simulator Screenshot*
 assets/screenshots/raw-*
 # Large source mockup(s) — transcoded to triptunes-demo-framed.mp4; kept local, not deployed
 assets/video/Detail Mockup*.MP4
+
+# Internal notes — kept local: the repo is public and its files are served on triptunes.xyz
+/docs/
+/bsides-page-spec.md
+/AGENTS.md
